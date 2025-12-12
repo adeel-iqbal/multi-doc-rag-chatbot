@@ -210,10 +210,10 @@ max_size_mb = 500
 ## 📸 Screenshots
 
 ### Upload Interface
-![Upload Interface](screenshots/preview1.png)
+![Chat Interface](screenshots/preview1.png)
 
 ### Chat Interface
-![Chat Interface](screenshots/preview2.png)
+![Upload Interface](screenshots/preview2.png)
 
 ### Multi-Document Query
 ![Multi-Document Query](screenshots/preview3.png)
