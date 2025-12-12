@@ -1,0 +1,104 @@
+[project]
+# List of environment variables to be provided by each user to use the app.
+user_env = []
+
+# Duration (in seconds) during which the session is saved when the connection is lost
+session_timeout = 7200
+
+# Duration (in seconds) of the user session expiry
+user_session_timeout = 1296000 # 15 days
+
+# Enable third parties caching (e.g., LangChain cache)
+cache = false
+
+# Whether to persist user environment variables (API keys) to the database
+# Set to true to store user env vars in DB, false to exclude them for security
+persist_user_env = false
+
+# Whether to mask user environment variables (API keys) in the UI with password type
+# Set to true to show API keys as ***, false to show them as plain text
+mask_user_env = false
+
+# Authorized origins
+allow_origins = ["*"]
+
+[features]
+# Process and display HTML in messages. This can be a security risk
+unsafe_allow_html = false
+
+# Process and display mathematical expressions.
+latex = false
+
+# Autoscroll new user messages at the top of the window
+user_message_autoscroll = true
+
+# Automatically tag threads with the current chat profile
+auto_tag_thread = true
+
+# Allow users to edit their own messages
+edit_message = true
+
+# Allow users to share threads
+allow_thread_sharing = false
+
+[features.slack]
+# Add emoji reaction when message is received
+reaction_on_message_received = false
+
+# Authorize users to spontaneously upload files with messages
+[features.spontaneous_file_upload]
+    enabled = true
+    # Allows all file types
+    accept = ["*/*"]
+    # Allows 20 files at once
+    max_files = 20
+    # Allows 500MB total size
+    max_size_mb = 500
+
+[features.audio]
+    enabled = false
+    sample_rate = 24000
+
+[features.mcp]
+    enabled = false
+
+[features.mcp.sse]
+    enabled = true
+
+[features.mcp.streamable-http]
+    enabled = true
+
+[features.mcp.stdio]
+    enabled = true
+    allowed_executables = [ "npx", "uvx" ]
+
+[UI]
+# Name of the assistant.
+name = "OmniRAG"
+
+# Set Dark Mode
+default_theme = "dark"
+
+# Layout
+layout = "wide"
+
+# Sidebar starts closed (hides the Readme button)
+default_sidebar_state = "closed"
+
+# Description of the assistant.
+# description = "Multi-Document RAG Chatbot for efficient knowledge and data retrieval."
+
+# Load assistant logo directly from URL.
+# logo_file_url = "/public/omnirag_logo.svg"
+
+# Chain of Thought (CoT) display mode.
+cot = "hidden"
+
+# Specify a CSS file that can be used to customize the user interface.
+# custom_css = "/public/test.css"
+
+# The style of alert boxes.
+alert_style = "classic"
+
+[meta]
+generated_by = "2.9.3"
